@@ -1,3 +1,5 @@
+/* Index.html */
+
 @media (max-width: 1100px) {
     #cabecalho {
         flex-wrap: wrap;
@@ -162,5 +164,148 @@
     .loja,
     .contato {
         grid-column: 1 / -1;
+    }
+}
+
+/* Produtos.html */
+
+@media (max-width: 1100px) {
+    .principal {
+        grid-template-columns: 220px minmax(0, 1fr);
+        gap: 20px;
+    }
+
+    .principal .parte_1 {
+        padding: 20px;
+    }
+
+    .principal .produto_categoria {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+    .principal .produto {
+        padding: 15px;
+    }
+
+    .principal .produto img {
+        height: 180px;
+    }
+
+    .principal .produto h3 {
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .textos_produtos {
+        padding: 20px 5% 10px;
+    }
+
+    .textos_produtos h1 {
+        font-size: 1.8rem;
+    }
+
+    .principal {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        padding: 15px 5% 30px;
+    }
+
+    .principal .parte_1 {
+        width: 100%;
+        padding: 20px;
+    }
+
+    .principal .categorias {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .principal .parte_2 {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .principal .produto_categoria {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 15px;
+    }
+
+    .principal .produto img {
+        height: 170px;
+    }
+
+    .principal .catalogo_cabecalho {
+        gap: 15px;
+        margin-bottom: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .textos_produtos h1 {
+        font-size: 1.5rem;
+    }
+
+    .textos_produtos p {
+        font-size: 0.8rem;
+    }
+
+    .principal {
+        gap: 20px;
+    }
+
+    .principal .parte_1 {
+        padding: 20px;
+    }
+
+    .principal .parte_1 h2 {
+        font-size: 1.1rem;
+    }
+
+    .principal .parte_1 h3 {
+        font-size: 0.9rem;
+    }
+
+    .principal .catalogo_cabecalho {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .principal .ordenacao {
+        width: 100%;
+    }
+
+    .principal .ordenacao select {
+        flex: 1;
+        min-width: 0;
+        font-size: 0.8rem;
+    }
+
+    .principal .produto_categoria {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .principal .produto {
+        padding: 20px;
+    }
+
+    .principal .produto img {
+        height: 200px;
+    }
+
+    .principal .produto h3 {
+        font-size: 1rem;
+    }
+
+    .principal .produto .promocional {
+        font-size: 1.1rem;
+    }
+
+    .principal .produto button {
+        padding: 12px;
     }
 }
