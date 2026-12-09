@@ -1,0 +1,166 @@
+@media (max-width: 1100px) {
+    #cabecalho {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .cabecalho_acoes {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .produto_categoria {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .diferenciais_categoria {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+    .diferencial {
+        border: none;
+    }
+
+    #rodape .links {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 768px) {
+    .banner_principal img {
+        height: 400px;
+        object-position: left center;
+    }
+
+    .banner_texto {
+        left: 5%;
+        max-width: 80%;
+    }
+
+    .banner_texto h1 {
+        font-size: 2rem;
+    }
+
+    .banner_texto p {
+        font-size: 0.9rem;
+    }
+
+    .titulo_categoria,
+    .titulo_produtos,
+    .titulo_diferenciais {
+        font-size: 1.7rem;
+    }
+
+    .categorias {
+        gap: 15px;
+    }
+
+    .produto_categoria {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+    #rodape .links {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 480px) {
+    #cabecalho {
+        padding: 15px;
+    }
+
+    .cabecalho_titulo {
+        font-size: 1.7rem;
+    }
+
+    .menu {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .menu_link_a {
+        font-size: 0.8rem;
+    }
+
+    .pesquisa {
+        flex: 1;
+        min-width: 0;
+    }
+
+    .cabecalho_acoes {
+        gap: 15px;
+    }
+
+    .banner_principal img {
+        height: 350px;
+        object-position: left center;
+    }
+
+    .banner_texto h1 {
+        font-size: 1.8rem;
+    }
+
+    .banner_texto p {
+        font-size: 0.8rem;
+    }
+
+    .banner_principal button {
+        padding: 12px 18px;
+    }
+
+    .titulo_categoria,
+    .titulo_produtos,
+    .titulo_diferenciais {
+        font-size: 1.5rem;
+    }
+
+    .categorias {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .categorias a {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .categorias p {
+        font-size: 0.8rem;
+    }
+
+    .categorias img {
+        width: 80px;
+        height: 65px;
+    }
+
+    .produto_categoria {
+        grid-template-columns: 1fr;
+    }
+
+    .produto img {
+        height: 220px;
+    }
+
+    .diferenciais_categoria {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .diferencial {
+        padding: 10px;
+    }
+
+    #rodape .links {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 25px;
+    }
+
+    .loja,
+    .contato {
+        grid-column: 1 / -1;
+    }
+}
