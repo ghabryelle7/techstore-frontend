@@ -1,0 +1,256 @@
+.contato-apresentacao {
+    padding: 25px 5% 20px;
+    background-color: var(--color-background);
+    color: var(--color-text);
+    text-align: center;
+}
+
+.contato-apresentacao .breadcrumb {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    color: var(--color-text);
+    font-size: 0.85rem;
+}
+
+.contato-apresentacao .breadcrumb a {
+    transition: color var(--transition);
+}
+
+.contato-apresentacao .breadcrumb a:hover {
+    color: var(--color-secondary);
+}
+
+.contato-apresentacao .breadcrumb i {
+    font-size: 0.7rem;
+}
+
+.contato-apresentacao h1 {
+    margin: 15px 0 5px;
+    color: var(--color-primary);
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+.contato-apresentacao p {
+    margin: 10px 0;
+    font-size: 0.9rem;
+}
+
+.contato-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+    align-items: stretch;
+    gap: 30px;
+    max-width: var(--container-large);
+    margin: 0 auto;
+    padding: 40px 5%;
+}
+
+.contato-informacoes {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    padding: 30px;
+    border-radius: 15px;
+    background-color: var(--color-background);
+}
+
+.contato-informacoes h2,
+.contato-formulario h2 {
+    margin: 0 0 10px;
+    color: var(--color-primary);
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.contato-informacoes > p,
+.contato-formulario > p {
+    margin: 0 0 30px;
+    color: var(--color-text);
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
+.contato-lista {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.contato-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.contato-item > i {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 48px;
+    height: 48px;
+    border-radius: 10px;
+    background-color: #DBEAFE;
+    color: var(--color-secondary);
+    font-size: 1.4rem;
+}
+
+.contato-conteudo {
+    min-width: 0;
+}
+
+.contato-conteudo h3 {
+    margin: 0 0 5px;
+    color: var(--color-primary);
+    font-size: 0.95rem;
+    font-weight: 600;
+}
+
+.contato-conteudo p,
+.contato-conteudo a {
+    margin: 0;
+    color: var(--color-text);
+    font-size: 0.85rem;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+.contato-conteudo a {
+    transition: color var(--transition);
+}
+
+.contato-conteudo a:hover {
+    color: var(--color-secondary);
+}
+
+.contato-redes {
+    margin-top: auto;
+    padding-top: 30px;
+}
+
+.contato-redes h3 {
+    margin: 0 0 15px;
+    padding-top: 20px;
+    border-top: 1px solid var(--color-border);
+    color: var(--color-primary);
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+.contato-redes .redes-sociais {
+    gap: 12px;
+}
+
+.contato-redes .redes-sociais a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 8px;
+    background-color: var(--color-white);
+    color: var(--color-secondary);
+    transition: background-color var(--transition),
+                color var(--transition);
+}
+
+.contato-redes .redes-sociais a:hover {
+    background-color: var(--color-secondary);
+    color: var(--color-white);
+}
+
+.contato-formulario {
+    min-width: 0;
+    padding: 30px;
+    border: 1px solid var(--color-border);
+    border-radius: 15px;
+    background-color: var(--color-white);
+}
+
+.formulario-contato {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.formulario-campo {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-width: 0;
+}
+
+.formulario-campo label {
+    color: var(--color-primary);
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.formulario-campo input,
+.formulario-campo select,
+.formulario-campo textarea {
+    width: 100%;
+    min-width: 0;
+    padding: 12px 15px;
+    border: 1px solid var(--color-border);
+    border-radius: 8px;
+    background-color: var(--color-background);
+    color: var(--color-primary);
+    font-size: 0.85rem;
+    transition: border-color var(--transition),
+                background-color var(--transition);
+}
+
+.formulario-campo input::placeholder,
+.formulario-campo textarea::placeholder {
+    color: var(--color-text);
+}
+
+.formulario-campo input:focus,
+.formulario-campo select:focus,
+.formulario-campo textarea:focus {
+    border-color: var(--color-secondary);
+    background-color: var(--color-white);
+}
+
+.formulario-campo select {
+    cursor: pointer;
+}
+
+.formulario-campo select:invalid {
+    color: var(--color-text);
+}
+
+.formulario-campo select option {
+    color: var(--color-primary);
+}
+
+.formulario-campo textarea {
+    min-height: 120px;
+    resize: vertical;
+    line-height: 1.5;
+}
+
+.formulario-botao {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+    background-color: var(--color-secondary);
+    color: var(--color-white);
+    font-size: 0.9rem;
+    font-weight: 600;
+    transition: background-color var(--transition);
+}
+
+.formulario-botao:hover {
+    background-color: var(--color-secondary-hover);
+}
